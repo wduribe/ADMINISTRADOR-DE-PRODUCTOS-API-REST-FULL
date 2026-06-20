@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+
+.DS_Store
+logs/
+mongo/
+postgres/
+/src/generated/prisma
+
+/generated/prisma
+
+/generated/prisma
+
+/generated/prisma
+
+/generated/prisma
